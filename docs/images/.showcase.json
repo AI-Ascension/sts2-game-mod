@@ -1,0 +1,136 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Game-process adapter: a bounded main-thread work queue, versioned ABI check, and HTTP request admission limits.",
+   "icon_sha256": "29381eafbf43b0767f4a14682fd6f859716f389555df5bf808fe6eb4961da1cc",
+   "language": "Rust",
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "AI-Ascension",
+   "repo": "sts2-game-mod",
+   "topics": [
+    "ai-ascension",
+    "csharp",
+    "dotnet",
+    "ffi",
+    "game-mod",
+    "host-boundary",
+    "modding",
+    "rust",
+    "slay-the-spire-2"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [
+   "generation:docs/images/banner.png",
+   "generation:docs/images/card.svg",
+   "staged:docs/images/banner.png",
+   "staged:docs/images/card.svg"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "4fa8e122c5f925226f4f101df3d31175a461fb5208a9d6ca71a0753f3d545e96"
+   },
+   "docs/images/banner.png": {
+    "sha256": "de4ad05379eb5448a116fd8579947dec71c0d1f18e3ad2d8d80c399f964ceb3a"
+   },
+   "docs/images/card.svg": {
+    "sha256": "6d92cf1cd1ec5c74503862a8c834238b81794a39bf96e0c5c5300a98aa3f6cdc"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 36992,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      72.2,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Rust"
+    },
+    {
+     "box": [
+      604.2,
+      243.0,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    },
+    {
+     "box": [
+      696.3,
+      243.0,
+      147.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "CI workflows"
+    }
+   ],
+   "fingerprint": "2ebbf0efb8fa7166e898addc34270de0226e5b659f763a917e034c5e4cd49f2c",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1354377975,
+   "scale": 1,
+   "sha256": "de4ad05379eb5448a116fd8579947dec71c0d1f18e3ad2d8d80c399f964ceb3a",
+   "staged_description": {
+    "live_description_sha256": "0dce8f20749a96ebfcc96c58693771604d70508aa1dbde838760c42b2d484bc3",
+    "sha256": "6b0602bb7239d4b88dfb40227aada27bf9030b71da06bf84eebd27565a9b5274",
+    "text": "Manage deployment configuration and documentation for Slay the Spire 2 Mod."
+   }
+  },
+  "card.svg": {
+   "bytes": 21172,
+   "fingerprint": "2ebbf0efb8fa7166e898addc34270de0226e5b659f763a917e034c5e4cd49f2c",
+   "repository_id": 1354377975,
+   "sha256": "6d92cf1cd1ec5c74503862a8c834238b81794a39bf96e0c5c5300a98aa3f6cdc",
+   "staged_description": {
+    "live_description_sha256": "0dce8f20749a96ebfcc96c58693771604d70508aa1dbde838760c42b2d484bc3",
+    "sha256": "6b0602bb7239d4b88dfb40227aada27bf9030b71da06bf84eebd27565a9b5274",
+    "text": "Manage deployment configuration and documentation for Slay the Spire 2 Mod."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "3828c344b27553f9dc553c44785fbbe0085f0f978da7f556c4af7bf7d906536f",
+  "first_run_at": "2026-11-30T15:11:09Z",
+  "last_changed_at": "2026-11-30T15:11:09Z",
+  "last_run_at": "2026-11-30T15:11:09Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "AI-Ascension/sts2-game-mod",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
