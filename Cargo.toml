@@ -21,7 +21,7 @@ publish = false
 [workspace.dependencies]
 serde = { version = "=1.0.229", features = ["derive"] }
 serde_json = "=1.0.151"
-getrandom = "=0.4.3"
+getrandom = "=0.4.4"
 jsonschema = { version = "=0.60.2", default-features = false }
 libc = "=0.2.191"
 sts2-game-core = { git = "https://github.com/AI-Ascension/sts2-game-core.git", rev = "5070070784d6b62dabf535a230bcdb46a054e3ef" }
